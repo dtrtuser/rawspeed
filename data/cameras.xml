@@ -4360,6 +4360,9 @@
 			</ColorMatrix>
 		</ColorMatrices>
 	</Camera>
+	<Camera make="NIKON CORPORATION" model="NIKON Z70" supported="unknown-no-samples">
+		<ID make="Nikon" model="Z70">Nikon Z 70</ID>
+	</Camera>
 	<Camera make="NIKON CORPORATION" model="NIKON Z fc" mode="14bit-compressed">
 		<ID make="Nikon" model="Z fc">Nikon Z fc</ID>
 		<CFA width="2" height="2">
@@ -14539,8 +14542,23 @@
 			</ColorMatrix>
 		</ColorMatrices>
 	</Camera>
-	<Camera make="SONY" model="ILX-LR1" supported="unknown-no-samples">
+	<Camera make="SONY" model="ILX-LR1">
 		<ID make="Sony" model="ILX-LR1">Sony ILX-LR1</ID>
+		<CFA width="2" height="2">
+			<Color x="0" y="0">RED</Color>
+			<Color x="1" y="0">GREEN</Color>
+			<Color x="0" y="1">GREEN</Color>
+			<Color x="1" y="1">BLUE</Color>
+		</CFA>
+		<Crop x="0" y="0" width="-32" height="0"/>
+		<Sensor black="512" white="16383"/>
+		<ColorMatrices>
+			<ColorMatrix planes="3">
+				<ColorMatrixRow plane="0">8200 -2976 -719</ColorMatrixRow>
+				<ColorMatrixRow plane="1">-4296 12053 2532</ColorMatrixRow>
+				<ColorMatrixRow plane="2">-429 1282 5774</ColorMatrixRow>
+			</ColorMatrix>
+		</ColorMatrices>
 	</Camera>
 	<Camera make="SONY" model="SLT-A99">
 		<ID make="Sony" model="SLT-A99">Sony SLT-A99</ID>
@@ -18548,6 +18566,9 @@
 	</Camera>
 	<Camera make="LEICA CAMERA AG" model="LEICA Q3 43" mode="dng">
 		<ID make="Leica" model="Q3 43">LEICA Q3 43</ID>
+	</Camera>
+	<Camera make="LEICA CAMERA AG" model="LEICA Q3 43 MONO" mode="dng">
+		<ID make="Leica" model="Q3 43 Monochrom">LEICA Q3 43 MONO</ID>
 	</Camera>
 	<Camera make="LEICA CAMERA AG" model="LEICA Q3 MONO" mode="dng">
 		<ID make="Leica" model="Q3 Monochrom">LEICA Q3 MONO</ID>
