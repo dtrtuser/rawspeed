@@ -40,13 +40,13 @@ jobs:
     steps:
       - name: Fetch/Checkout RawSpeed git repo
         timeout-minutes: 2
-        uses: actions/checkout@v6
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           path: 'rawspeed'
           fetch-depth: 1
       - name: Install Base Dependencies
         timeout-minutes: 3
-        uses: msys2/setup-msys2@v2
+        uses: msys2/setup-msys2@3c51bf698df1e37b2261f53cb67797b97761185c # v2.34.0
         with:
           cache: false
           msystem: ${{ inputs.msys2-msystem }}
@@ -147,7 +147,7 @@ jobs:
       - if: inputs.flavor == 'Coverage'
         timeout-minutes: 1
         name: Cache code coverage (windows reports)
-        uses: actions/cache/save@v5
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ${{ env.COVERAGE_REPORT_PREFIX }}/windows # relative path!
           key: coverage-${{ github.sha }}-windows
